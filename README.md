@@ -39,16 +39,7 @@ Some features depend on the phone, the Android version and the access available.
 
 This source was **recovered from the release APK** by decompiling it. It is not the original project, so comments and some names are missing. Make code changes in `app/`.
 
-## Build
 
-You need JDK 17, [apktool 3.0.3](https://github.com/iBotPeaches/Apktool/releases) and the Android SDK build-tools (`zipalign`, `apksigner`).
-
-```sh
-apktool b app -o unsigned.apk
-zipalign -f -p 4 unsigned.apk aligned.apk
-apksigner sign --ks your.keystore --out X4D-Magisk.apk aligned.apk
-apksigner verify X4D-Magisk.apk
-```
 
 
 
