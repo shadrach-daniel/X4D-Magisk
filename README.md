@@ -50,21 +50,7 @@ apksigner sign --ks your.keystore --out X4D-Magisk.apk aligned.apk
 apksigner verify X4D-Magisk.apk
 ```
 
-To create a key:
 
-```sh
-keytool -genkeypair -keystore your.keystore -alias mykey -keyalg RSA -keysize 2048 -validity 10000
-```
-
-An update only installs over an existing copy if it is signed with the same key. Never commit your keystore.
-
-## Publish to GitHub (Windows)
-
-1. Install [Git for Windows](https://git-scm.com/download/win).
-2. Create a [personal access token](https://github.com/settings/tokens) (classic) with the `repo` scope.
-3. Double-click `push.bat` and answer the prompts.
-
-The token is typed hidden and is not saved by the script.
 
 ## Third-party components
 
