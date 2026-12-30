@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X4D Magisk</string>
+    <string name="q_d_deep">One tap deep clean</string>
+    <string name="q_d_junk">One tap to clean junk files</string>
+    <string name="q_d_manual">Manual boost on/off</string>
+    <string name="q_d_master">Watchdog on/off</string>
+    <string name="q_d_ovl">Stats overlay on/off</string>
+    <string name="q_d_panel">Control panel: every X4D switch plus phone temperature and RAM</string>
+    <string name="q_d_ram">One tap to clean RAM</string>
+    <string name="q_d_saver">Battery saver on/off</string>
+    <string name="q_d_status">Phone temperature and RAM</string>
+    <string name="q_l_deep">X4D Deep clean</string>
+    <string name="q_l_junk">X4D Clean junk</string>
+    <string name="q_l_manual">X4D Boost</string>
+    <string name="q_l_master">X4D Watchdog</string>
+    <string name="q_l_ovl">X4D Stats overlay</string>
+    <string name="q_l_panel">X4D Control panel</string>
+    <string name="q_l_ram">X4D Clean RAM</string>
+    <string name="q_l_saver">X4D Battery saver</string>
+    <string name="q_l_status">X4D Temp and RAM</string>
+    <string name="q_t_deep">Deep clean</string>
+    <string name="q_t_junk">Clean junk</string>
+    <string name="q_t_manual">Boost</string>
+    <string name="q_t_master">Watchdog</string>
+    <string name="q_t_ovl">Stats overlay</string>
+    <string name="q_t_ram">Clean RAM</string>
+    <string name="q_t_saver">Battery saver</string>
+</resources>

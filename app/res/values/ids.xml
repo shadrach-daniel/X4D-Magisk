@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <id name="q_b_deep" />
+    <id name="q_b_junk" />
+    <id name="q_b_manual" />
+    <id name="q_b_master" />
+    <id name="q_b_ovl" />
+    <id name="q_b_ram" />
+    <id name="q_b_saver" />
+    <id name="q_head" />
+    <id name="q_i_deep" />
+    <id name="q_i_junk" />
+    <id name="q_i_manual" />
+    <id name="q_i_master" />
+    <id name="q_i_ovl" />
+    <id name="q_i_ram" />
+    <id name="q_i_saver" />
+    <id name="q_icon" />
+    <id name="q_name" />
+    <id name="q_ram_bar" />
+    <id name="q_ram_text" />
+    <id name="q_root" />
+    <id name="q_state" />
+    <id name="q_t_deep" />
+    <id name="q_t_junk" />
+    <id name="q_t_manual" />
+    <id name="q_t_master" />
+    <id name="q_t_ovl" />
+    <id name="q_t_ram" />
+    <id name="q_t_saver" />
+    <id name="q_temp" />
+</resources>

@@ -1,0 +1,6 @@
+id=x4d_watchdog
+name=X4D Watchdog
+version=v1.5
+versionCode=7
+author=X4D
+description=Boot-time game watchdog installed by X4D Magisk. Takes over when the app is not running; steps aside when it is.

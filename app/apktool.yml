@@ -1,0 +1,15 @@
+version: 3.0.3
+apkFileName: X4D-Magisk-v5_0_0.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 34
+versionInfo:
+  versionCode: 76
+  versionName: 5.0.0
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/q_root" android:background="@drawable/q_bg_off" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/q_icon" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/q_ic_shield" android:contentDescription="@null" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_weight="1.0">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/q_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="X4D" android:singleLine="true" />
+        <TextView android:textSize="11.0sp" android:textColor="#b3ffffff" android:id="@id/q_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:singleLine="true" />
+    </LinearLayout>
+</LinearLayout>
